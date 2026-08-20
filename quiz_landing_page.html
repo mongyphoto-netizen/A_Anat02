@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบทดสอบความรู้: โครงสร้างอาคารและการรับมือแผ่นดินไหว</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8fafc;
+            color: #334155;
+        }
+        .hero-pattern {
+            background-color: #1e293b;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23334155' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .radio-custom:checked + div {
+            border-color: #3b82f6;
+            background-color: #eff6ff;
+        }
+        .radio-custom:checked + div .radio-inner {
+            background-color: #3b82f6;
+            border-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-12">
+    <!-- Header Section -->
+    <header class="hero-pattern text-white pt-16 pb-24 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">แบบทดสอบความรู้</h1>
+            <p class="text-xl md:text-2xl text-slate-300">เรื่อง การตรวจสอบ ออกแบบ และเตรียมอาคารให้ปลอดภัยจากแผ่นดินไหว</p>
+        </div>
+    </header>
+
+    <!-- Quiz Form Section -->
+    <main class="max-w-4xl mx-auto -mt-16 px-4">
+        <div class="bg-white rounded-xl shadow-lg p-6 md:p-10">
+            <div class="mb-8 border-b pb-6">
+                <p class="text-lg text-slate-600">คำชี้แจง: โปรดเลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว เพื่อทดสอบความเข้าใจของท่านจากเนื้อหาวิดีโอ</p>
+            </div>
+
+            <form id="quizForm" class="space-y-10">
+                <!-- User Info -->
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200 mb-6">
+                    <label for="nickname" class="block text-lg font-medium text-blue-900 mb-2">ชื่อเล่นหรือนามสมมุติ <span class="text-red-500">*</span></label>
+                    <input type="text" id="nickname" name="nickname" required
+                        class="w-full px-4 py-3 rounded-md border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                        placeholder="กรอกชื่อของคุณที่นี่...">
+                </div>
+
+                <!-- Question 1 -->
+                <div class="question-block" data-q="1">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">1.</span> เนื้อหาวิดีโอนี้มีจุดมุ่งหมายหลักเพื่ออะไร?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q1" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. สอนการตกแต่งบ้านให้สวยงาม</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q1" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. อธิบายวิธีทำนายแผ่นดินไหวล่วงหน้าอย่างแม่นยำ</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q1" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. ให้ความรู้เรื่องการตรวจสอบ ออกแบบ และเตรียมอาคารให้ปลอดภัยจากแผ่นดินไหว</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q1" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. แนะนำวิธีสร้างอาคารให้มีราคาถูกที่สุด</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q1" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. อธิบายการเกิดภูเขาไฟระเบิดและสึนามิ</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-block" data-q="2">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">2.</span> ส่วนใดของอาคารที่ถือเป็นโครงสร้างหลักในการรับแรงแผ่นดินไหว?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q2" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. เสาและคาน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q2" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. ประตูและหน้าต่าง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q2" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. สีผนังและกระเบื้อง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q2" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. เฟอร์นิเจอร์และของตกแต่ง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q2" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. ผ้าม่านและพรมปูพื้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-block" data-q="3">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">3.</span> เหตุใด “เสา” จึงมีความสำคัญมากต่อความปลอดภัยของอาคาร?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q3" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. เพราะช่วยทำให้อาคารดูสวยงาม</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q3" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. เพราะเป็นส่วนที่ใช้ติดตั้งระบบไฟฟ้า</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q3" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. เพราะเป็นส่วนที่รับน้ำหนักและแรงจากการโยกตัวของอาคาร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q3" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. เพราะช่วยป้องกันเสียงรบกวนจากภายนอก</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q3" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. เพราะเป็นส่วนที่เปลี่ยนได้ง่ายที่สุด</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question-block" data-q="4">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">4.</span> จากเนื้อหา เสาอาคารโดยทั่วไปไม่ควรมีขนาดเล็กกว่าประมาณเท่าใด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q4" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. 5 เซนติเมตร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q4" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. 10 เซนติเมตร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q4" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. 15 เซนติเมตร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q4" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. 20 เซนติเมตร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q4" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. 50 เซนติเมตร</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="question-block" data-q="5">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">5.</span> อาคารที่มีชั้นล่างโล่งมาก เช่น อาคารใต้ถุนโล่ง มีความเสี่ยงอย่างไรเมื่อเกิดแผ่นดินไหว?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q5" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. ทำให้อาคารร้อนมากขึ้น</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q5" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. ทำให้ระบายอากาศได้น้อยลง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q5" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. แรงด้านข้างอาจกระจุกตัวที่ชั้นล่างจนเกิด “ชั้นอ่อน”</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q5" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. ทำให้หลังคารับน้ำหนักมากเกินไป</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q5" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. ทำให้พื้นอาคารเกิดความชื้นสะสม</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="question-block" data-q="6">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">6.</span> คำว่า “ชั้นอ่อน” หรือ Weak Story หมายถึงข้อใด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q6" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. ชั้นที่ไม่มีคนใช้งาน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q6" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. ชั้นที่มีความแข็งแรงหรือความต้านทานแรงด้านข้างน้อยกว่าชั้นอื่น</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q6" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. ชั้นที่อยู่สูงที่สุดของอาคาร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q6" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. ชั้นที่ใช้เป็นห้องเรียนเท่านั้น</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q6" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. ชั้นที่มีผนังทาสีอ่อน</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="question-block" data-q="7">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">7.</span> รอยต่อระหว่างอาคารหรือสะพานเชื่อมอาคารอาจเป็นจุดเสี่ยงเมื่อเกิดแผ่นดินไหวเพราะเหตุใด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q7" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. เพราะทำให้อาคารดูไม่เป็นระเบียบ</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q7" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. เพราะอาคารแต่ละส่วนอาจโยกตัวไม่เท่ากันจนเกิดการกระแทกหรือแยกตัว</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q7" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. เพราะเป็นบริเวณที่แสงแดดส่องไม่ถึง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q7" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. เพราะเป็นจุดที่ทำความสะอาดยาก</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q7" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. เพราะทำให้อาคารมีเสียงสะท้อนมากขึ้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="question-block" data-q="8">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">8.</span> สิ่งใดต่อไปนี้เป็นองค์ประกอบที่ไม่ใช่โครงสร้างหลัก แต่ควรยึดรั้งให้มั่นคงเพื่อลดอันตรายจากแผ่นดินไหว?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q8" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. ชั้นวางของ โคมไฟ และฝ้าเพดาน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q8" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. สีทาบ้านและลวดลายผนัง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q8" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. ผ้าม่านและปลอกหมอน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q8" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. โต๊ะอาหารและแจกันเท่านั้น</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q8" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. สนามหญ้าและต้นไม้ภายนอกอาคารเท่านั้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="question-block" data-q="9">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">9.</span> ทางหนีไฟที่ปลอดภัยควรมีลักษณะอย่างไร?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q9" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. มีของวางกีดขวางเพื่อป้องกันคนเดินผ่าน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q9" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. ใช้เป็นพื้นที่เก็บของชั่วคราว</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q9" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. ไม่มีป้ายบอกทางเพื่อไม่ให้คนสับสน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q9" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. โล่ง ไม่มีสิ่งกีดขวาง และมีป้ายทางหนีไฟที่ชัดเจน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q9" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. เปิดใช้เฉพาะเวลามีเจ้าหน้าที่อยู่เท่านั้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="question-block" data-q="10">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">10.</span> การทดสอบโครงสร้างในห้องปฏิบัติการโดยให้แรงด้านข้างมีประโยชน์อย่างไร?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q10" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. เพื่อทดสอบสีของอาคารว่าจะซีดเร็วหรือไม่</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q10" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. เพื่อดูว่าอาคารมีความสวยงามเพียงใด</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q10" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. เพื่อเข้าใจพฤติกรรม จุดอ่อน จุดเสี่ยง และจุดวิบัติของโครงสร้าง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q10" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. เพื่อใช้แทนการก่อสร้างอาคารจริงทั้งหมด</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q10" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. เพื่อทำให้อาคารมีมูลค่าทางการตลาดสูงขึ้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 11 -->
+                <div class="question-block" data-q="11">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">11.</span> รอยร้าวแบบใดที่น่ากังวลมากกว่าเมื่อพิจารณาความเสียหายจากแผ่นดินไหว?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q11" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. รอยขีดเขียนบนผนัง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q11" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. รอยเปื้อนจากน้ำฝน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q11" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. รอยร้าวลายงาขนาดเล็กที่เกิดจากวัสดุ</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q11" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. รอยร้าวขนาดใหญ่ที่เกิดจากการเสียรูปของโครงสร้าง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q11" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. รอยต่อของสีทาผนัง</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 12 -->
+                <div class="question-block" data-q="12">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">12.</span> แม้ผนังบางส่วนจะไม่ใช่โครงสร้างหลัก แต่ยังอาจเป็นอันตรายได้เพราะเหตุใด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q12" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. เพราะอาจล้มทับคนในอาคารได้</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q12" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. เพราะทำให้อาคารมีเสียงก้อง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q12" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. เพราะทำให้สีผนังหลุดลอก</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q12" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. เพราะทำให้อาคารดูเก่า</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q12" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. เพราะทำให้แสงสว่างลดลง</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 13 -->
+                <div class="question-block" data-q="13">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">13.</span> วิธีใดเป็นการเสริมกำลังผนังเพื่อลดโอกาสพังทลายเมื่อเกิดแผ่นดินไหว?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q13" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. ทาสีผนังใหม่</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q13" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. ติดวอลเปเปอร์หนา</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q13" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. ใช้ตะแกรงเหล็กฉีกและฉาบคอนกรีต</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q13" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. เปลี่ยนหลอดไฟให้สว่างขึ้น</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q13" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. ติดผ้าม่านกันฝุ่น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 14 -->
+                <div class="question-block" data-q="14">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">14.</span> “Concrete jacket” หมายถึงวิธีการใด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q14" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. การหุ้มเสาด้วยผ้าใบกันน้ำ</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q14" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. การทาสีกันสนิมบนเสา</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q14" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. การพอกเสาด้วยคอนกรีตเพื่อเพิ่มกำลังรับแรง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q14" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. การเจาะเสาให้มีน้ำหนักเบาลง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q14" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. การติดกระจกตกแต่งรอบเสา</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 15 -->
+                <div class="question-block" data-q="15">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">15.</span> “Steel jacket” คือวิธีเสริมกำลังแบบใด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q15" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. การใช้เหล็กห่อหุ้มเสาเพื่อเพิ่มความสามารถในการรับแรง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q15" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. การนำเหล็กมาทำรั้วรอบอาคาร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q15" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. การติดป้ายเหล็กบนผนัง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q15" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. การเปลี่ยนหลังคาเป็นแผ่นเหล็ก</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q15" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. การใช้เหล็กทำประตูหนีไฟเท่านั้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 16 -->
+                <div class="question-block" data-q="16">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">16.</span> เส้นใยธรรมชาติ เช่น เชือกปอ สามารถนำมาใช้เสริมกำลังเสาได้อย่างไร?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q16" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. ใช้พันเสาและทาน้ำยาเคลือบเพื่อช่วยเพิ่มกำลังรับแรง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q16" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. ใช้แทนเหล็กเสริมทั้งหมดในอาคาร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q16" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. ใช้ปูพื้นเพื่อกันแรงสั่นสะเทือน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q16" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. ใช้ทำผ้าม่านลดแรงลม</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q16" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. ใช้ตกแต่งเสาให้ดูสวยงามเท่านั้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 17 -->
+                <div class="question-block" data-q="17">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">17.</span> การออกแบบอาคารใหม่ให้ปลอดภัยจากแผ่นดินไหวควรอ้างอิงมาตรฐานของหน่วยงานใด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q17" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. กรมโยธาธิการและผังเมือง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q17" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. กรมประมง</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q17" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. กรมป่าไม้</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q17" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. กรมการค้าภายใน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q17" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. กรมส่งเสริมการเกษตร</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 18 -->
+                <div class="question-block" data-q="18">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">18.</span> ปัจจัยใดมีผลต่อการออกแบบอาคารต้านทานแผ่นดินไหว?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q18" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. สีของอาคารและลวดลายพื้น</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q18" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. ยี่ห้อเฟอร์นิเจอร์ภายในอาคาร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q18" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. ที่ตั้งของอาคารและสภาพชั้นดิน</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q18" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. จำนวนต้นไม้ในสวนเท่านั้น</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q18" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. รูปแบบผ้าม่านและโคมไฟ</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 19 -->
+                <div class="question-block" data-q="19">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">19.</span> เทคโนโลยีใดช่วยตรวจวัดการสั่นของอาคารและใช้ประกอบการประเมินความปลอดภัยได้?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q19" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. เครื่องปรับอากาศ</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q19" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. โทรทัศน์วงจรปิดทั่วไป</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q19" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. เซ็นเซอร์ตรวจวัดการสั่นสะเทือนของอาคาร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q19" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. เครื่องถ่ายเอกสาร</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q19" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. หลอดไฟประหยัดพลังงาน</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 20 -->
+                <div class="question-block" data-q="20">
+                    <h3 class="text-xl font-medium mb-4"><span class="text-blue-600 font-bold">20.</span> ข้อใดสรุปแนวคิดสำคัญของเนื้อหานี้ได้ดีที่สุด?</h3>
+                    <div class="space-y-3">
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q20" value="ก" class="radio-custom sr-only" required>
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ก. แผ่นดินไหวห้ามไม่ได้ จึงไม่จำเป็นต้องเตรียมตัว</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q20" value="ข" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ข. บ้านที่ดีคือบ้านที่มีขนาดใหญ่และตกแต่งสวยงามที่สุด</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q20" value="ค" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ค. อาคารที่เกิดรอยร้าวทุกชนิดต้องทุบทิ้งทันที</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q20" value="ง" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>ง. แม้เราห้ามแผ่นดินไหวไม่ได้ แต่สามารถออกแบบ ตรวจสอบ และเสริมกำลังอาคารให้ปลอดภัยขึ้นได้</span>
+                            </div>
+                        </label>
+                        <label class="block cursor-pointer relative">
+                            <input type="radio" name="q20" value="จ" class="radio-custom sr-only">
+                            <div class="p-4 rounded-lg border border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition-colors flex items-center">
+                                <div class="radio-inner w-5 h-5 rounded-full border-2 border-slate-300 mr-3 flex-shrink-0"></div>
+                                <span>จ. การป้องกันแผ่นดินไหวทำได้เฉพาะอาคารสูงเท่านั้น</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="pt-8 border-t">
+                    <button type="submit" id="submitBtn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg shadow-md transition-colors text-lg flex justify-center items-center">
+                        <span id="btnText">ส่งคำตอบและดูผลคะแนน</span>
+                        <svg id="loadingIcon" class="animate-spin ml-3 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+
+            <!-- Result Section -->
+            <div id="resultSection" class="hidden mt-10 p-8 bg-slate-50 rounded-xl border border-slate-200 text-center">
+                <h2 class="text-3xl font-bold text-slate-800 mb-4">ผลคะแนนของคุณ</h2>
+                <div class="text-6xl font-black text-blue-600 mb-4" id="scoreDisplay">0/20</div>
+                <p class="text-lg text-slate-600 mb-6" id="scoreMessage">กรุณาทำแบบทดสอบให้ครบทุกข้อ</p>
+                <button id="retryBtn" class="bg-slate-200 hover:bg-slate-300 text-slate-700 font-semibold py-2 px-6 rounded-lg transition-colors">
+                    ทำแบบทดสอบอีกครั้ง
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center mt-12 text-slate-500 text-sm">
+        <p>&copy; 2026 แบบทดสอบความรู้ อาคารและแผ่นดินไหว</p>
+    </footer>
+
+    <script>
+        const correctAnswers = {
+            q1: 'ค', q2: 'ก', q3: 'ค', q4: 'ง', q5: 'ค',
+            q6: 'ข', q7: 'ข', q8: 'ก', q9: 'ง', q10: 'ค',
+            q11: 'ง', q12: 'ก', q13: 'ค', q14: 'ค', q15: 'ก',
+            q16: 'ก', q17: 'ก', q18: 'ค', q19: 'ค', q20: 'ง'
+        };
+
+        // URL ของ Google Apps Script Web App (นำ URL ที่ได้จากการ Deploy มาวางที่นี่)
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwACwBHIBxFKzwqN6tk43HMGGj-w-W0vqAgrqg2RWHfUbziOF6z3CtnO50ksGB-XMrv/exec';
+
+        const form = document.getElementById('quizForm');
+        const resultSection = document.getElementById('resultSection');
+        const scoreDisplay = document.getElementById('scoreDisplay');
+        const scoreMessage = document.getElementById('scoreMessage');
+        const retryBtn = document.getElementById('retryBtn');
+        const submitBtn = document.getElementById('submitBtn');
+        const btnText = document.getElementById('btnText');
+        const loadingIcon = document.getElementById('loadingIcon');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            // แสดงสถานะกำลังโหลด
+            submitBtn.disabled = true;
+            submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+            btnText.textContent = 'กำลังบันทึกข้อมูล...';
+            loadingIcon.classList.remove('hidden');
+
+            let score = 0;
+            const formData = new FormData(form);
+            const nickname = formData.get('nickname');
+            
+            let answersQuery = '';
+            for (let i = 1; i <= 20; i++) {
+                const answer = formData.get('q' + i);
+                if (answer) {
+                    answersQuery += `&q${i}=${encodeURIComponent(answer)}`;
+                }
+                if (answer === correctAnswers['q' + i]) {
+                    score++;
+                }
+            }
+
+            scoreDisplay.textContent = `${score}/20`;
+            
+            if (score === 20) {
+                scoreMessage.textContent = 'ยอดเยี่ยมมาก! คุณมีความเข้าใจในเรื่องนี้เป็นอย่างดี';
+                scoreMessage.classList.add('text-green-600');
+            } else if (score >= 15) {
+                scoreMessage.textContent = 'ทำได้ดีมาก! คุณมีความรู้ในระดับที่ดี';
+                scoreMessage.classList.add('text-blue-600');
+            } else if (score >= 10) {
+                scoreMessage.textContent = 'ผ่านเกณฑ์! แต่อาจจะต้องทบทวนเนื้อหาเพิ่มเติมเล็กน้อย';
+                scoreMessage.classList.add('text-orange-500');
+            } else {
+                scoreMessage.textContent = 'ควรทบทวนเนื้อหาในวิดีโออีกครั้ง เพื่อความเข้าใจที่ถูกต้อง';
+                scoreMessage.classList.add('text-red-500');
+            }
+
+            // ส่งข้อมูลไปยัง Google Sheets
+            try {
+                if (SCRIPT_URL !== 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL') {
+                    // ใช้ GET request ร่วมกับ mode no-cors เพื่อแก้ปัญหา CORS block ใน GitHub Pages
+                    await fetch(`${SCRIPT_URL}?nickname=${encodeURIComponent(nickname)}&score=${score}${answersQuery}`, {
+                        method: 'GET',
+                        mode: 'no-cors'
+                    });
+                } else {
+                    console.warn("ยังไม่ได้ตั้งค่า SCRIPT_URL ข้อมูลจะไม่ถูกบันทึกลง Google Sheets");
+                }
+            } catch (error) {
+                console.error("Error saving data:", error);
+            }
+
+            // คืนค่าปุ่ม submit
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+            btnText.textContent = 'ส่งคำตอบและดูผลคะแนน';
+            loadingIcon.classList.add('hidden');
+
+            // Hide form submit button, show results
+            form.querySelector('button[type="submit"]').parentElement.classList.add('hidden');
+            resultSection.classList.remove('hidden');
+            
+            // Scroll to results
+            resultSection.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        retryBtn.addEventListener('click', function() {
+            form.reset();
+            resultSection.classList.add('hidden');
+            form.querySelector('button[type="submit"]').parentElement.classList.remove('hidden');
+            
+            // (นำการเคลียร์ไฮไลต์ออก เนื่องจากไม่ได้แสดงเฉลยแล้ว)
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
